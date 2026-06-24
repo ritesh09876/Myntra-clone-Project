@@ -50,6 +50,9 @@
     height: 30px;
     border: none;
 }
+.HeaderRight form input:hover{
+    border: 1px solid black;
+}
 .profile ul{
     display: flex;
     gap: 20px;
@@ -98,6 +101,10 @@
     height: 250px;
     margin-top: 10px;
     
+}
+.brandItem img:hover{
+    transform: scale(1.05);
+    transition: 2s;
 }
 .Last{
     width: 100%;
